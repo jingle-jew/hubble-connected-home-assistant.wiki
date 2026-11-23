@@ -1,6 +1,6 @@
 View your Hubble camera in Home Assistant and, on supported models, read the temperature or adjust the camera from the same device page. This independent integration is in beta. Start with the model number on your camera or in its app.
 
-The examples describe the integration at [revision ec125cd](https://github.com/jingle-jew/hubble-connected-home-assistant/commit/ec125cd2e261159bf625c89bb5fd526e97c337da). Source links for implementation details point to that revision.
+The original examples use [revision ec125cd](https://github.com/jingle-jew/hubble-connected-home-assistant/commit/ec125cd2e261159bf625c89bb5fd526e97c337da). The HubbleClub 7101 guide also covers automatic discovery from subscriptions and live video verified on firmware `03.60.32`. [7101 hardware report](https://github.com/jingle-jew/hubble-connected-home-assistant/issues/4#issuecomment-7111737685)
 
 ## Set up a camera
 

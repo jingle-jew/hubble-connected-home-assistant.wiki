@@ -10,7 +10,7 @@ A successful response supplies a token, a temporary credential used with the sel
 
 The owned-device inventory can include the model, status, network identity and Orbweb connection details. A record establishes that the API returned a device for this account. Live video still requires a working media route.
 
-Some owned 3667 cameras appear only in the subscription inventory. Home Assistant checks that list and requests individual profiles for missing 3667 identifiers. An owner can also supply a missing registration ID in the options. The cloud response must identify the same camera that was requested. The automatic subscription recovery in this revision is limited to the 3667. A 7101 report is still open. [Inventory tests](https://github.com/jingle-jew/hubble-connected-home-assistant/blob/ec125cd2e261159bf625c89bb5fd526e97c337da/tests/test_cloud.py) · [7101 report](https://github.com/jingle-jew/hubble-connected-home-assistant/issues/4)
+A 3667 or 7101 can appear in the account’s subscription list even when the owned-device list is empty. Home Assistant uses the registration ID from the subscription to request the individual camera profile and checks that the returned identity matches. You can leave the optional registration ID field blank for this lookup. On the tested 7101, the profile supplied the Orbweb credentials used for live video on the same LAN. [Inventory tests](https://github.com/jingle-jew/hubble-connected-home-assistant/blob/ec94c49dd5df6251485dee456d49a83a47421e77/tests/test_cloud.py) · [7101 hardware report](https://github.com/jingle-jew/hubble-connected-home-assistant/issues/4#issuecomment-7111737685)
 
 ## Match the record to a local address
 

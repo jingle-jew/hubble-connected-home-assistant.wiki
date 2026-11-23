@@ -34,6 +34,8 @@ Installation gives Home Assistant the software. You will add the camera in the n
 4. For each detected 3667, you can leave **Local IP address** empty for automatic matching or enter that camera's private address to link its video and controls.
 5. Submit the form. On the integration page, open the device and try its camera entity. See the [model table](https://github.com/jingle-jew/hubble-connected-home-assistant/wiki/Devices-and-features) before looking for additional controls.
 
+For a HubbleClub 7101, use a version that includes the [7101 discovery fix](https://github.com/jingle-jew/hubble-connected-home-assistant/pull/7). Sign in at step 2 and leave the optional registration ID blank. Keep the camera and Home Assistant on the same LAN for live video.
+
 For a VM85CONNECT, choose **Motorola VM85CONNECT (manual)** at step 2 and use the [VM85 setup guide](https://github.com/jingle-jew/hubble-connected-home-assistant/wiki/Motorola-VM85CONNECT-setup). You can add separate manual entries for multiple VM85 cameras. There is one shared Hubble account entry.
 
 ## Change settings
