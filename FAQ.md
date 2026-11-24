@@ -12,7 +12,7 @@ The Hubble form supports email and password. The VM65X Connect report describes 
 
 ## My 7101 appears in HubbleClub. Why is it missing here?
 
-Use an integration version that includes the [7101 discovery fix](https://github.com/jingle-jew/hubble-connected-home-assistant/pull/7). Sign in with the Hubble account used in the app, leave the optional registration ID blank and reload the entry if it was already configured. Home Assistant checks subscriptions even when the owned-device list is empty. On firmware `03.60.32`, this created a camera entity and live video worked over Orbweb on the same LAN. If the camera is still missing, check the subscription and discovery counts in the debug log. [7101 hardware report](https://github.com/jingle-jew/hubble-connected-home-assistant/issues/4#issuecomment-7111737685) · [Troubleshooting](https://github.com/jingle-jew/hubble-connected-home-assistant/wiki/Troubleshooting-and-diagnostics)
+Sign in with the Hubble account used in the app, leave the optional registration ID blank and reload the entry if it was already configured. Home Assistant checks subscriptions even when the owned-device list is empty. On firmware `03.60.32`, this created a camera entity and live video worked over Orbweb on the same LAN. If the camera is still missing, check the subscription and discovery counts in the debug log. [7101 hardware report](https://github.com/jingle-jew/hubble-connected-home-assistant/issues/4#issuecomment-7111737685) · [Troubleshooting](https://github.com/jingle-jew/hubble-connected-home-assistant/wiki/Troubleshooting-and-diagnostics)
 
 ## Does HTTP 424 mean my partner account is unusable?
 
