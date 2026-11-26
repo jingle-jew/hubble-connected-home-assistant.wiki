@@ -8,6 +8,7 @@ An **entity** is an individual reading, control or camera view on a Home Assista
 | 3667 | Hubble account, optional local IP. Local Orbweb video (H.264). | Local temperature, Wi-Fi strength, bitrate and brightness. Cloud fallback can provide the first three. | Local night vision, bitrate, brightness and ceiling mount |
 | 7101 (HubbleClub, firmware `03.60.32`) | Hubble account, automatic subscription lookup. Live video over Orbweb LAN. | Temperature, Wi-Fi strength and bitrate unavailable in the reported setup | No working controls reported |
 | Motorola VM85CONNECT | Manual Motorola Nursery setup. Local Orbweb video (H.264) and G.711 A-law audio. | Camera entity only | Camera entity only |
+| Motorola Focus71 | Hubble account | Unverified | Unverified |
 
 [Compatibility record at the documented revision](https://github.com/jingle-jew/hubble-connected-home-assistant/blob/ec6cd1b0986c360042086cf98a8b1c8b418fa78b/COMPATIBLE_DEVICES.md) · [Luvion test report](https://github.com/jingle-jew/hubble-connected-home-assistant/pull/1) · [Motorola test report](https://github.com/jingle-jew/hubble-connected-home-assistant/pull/2)
 
