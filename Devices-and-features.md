@@ -2,10 +2,10 @@ An **entity** is an individual reading, control or camera view on a Home Assista
 
 | Camera | Setup and live view | Readings | Controls |
 | --- | --- | --- | --- |
-| 0667 | Hubble account or local setup. Direct local RTSP video. | Temperature, Wi-Fi strength and connectivity, current video bitrate | Night vision, video bitrate, indicator LED, ceiling mount |
-| 1667 (MBP167) | Hubble account or local setup. Direct local RTSP video. | Same readings as 0667, plus current brightness and contrast | Same controls as 0667, plus brightness and contrast |
+| 0667 (MBP667) | Hubble account or local setup. Direct local RTSP video. | Temperature, Wi-Fi strength and connectivity, current video bitrate | Night vision, video bitrate, indicator LED, ceiling mount |
+| 1667 (MBP667) | Hubble account or local setup. Direct local RTSP video. | Same readings as 0667, plus current brightness and contrast | Same controls as 0667, plus brightness and contrast |
 | 1844 (Luvion Essential Connect) | HubbleClub for Partners. Local Orbweb video with a shared go2rtc stream. | Unverified | Unverified |
-| 3667 | Hubble account, optional local IP. Local Orbweb video (H.264). | Local temperature, Wi-Fi strength, bitrate and brightness. Cloud fallback can provide the first three. | Local night vision, bitrate, brightness and ceiling mount |
+| 3667 (MBP667) | Hubble account, optional local IP. Local Orbweb video (H.264). | Local temperature, Wi-Fi strength, bitrate and brightness. Cloud fallback can provide the first three. | Local night vision, bitrate, brightness and ceiling mount |
 | 7101 (HubbleClub, firmware `03.60.32`) | Hubble account, automatic subscription lookup. Live video over Orbweb LAN. | Temperature, Wi-Fi strength and bitrate unavailable in the reported setup | No working controls reported |
 | Motorola VM85CONNECT | Manual Motorola Nursery setup. Local Orbweb video (H.264) and G.711 A-law audio. | Camera entity only | Camera entity only |
 | Motorola Focus71 | Hubble account | Unverified | Unverified |
